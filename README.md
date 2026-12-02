@@ -16,6 +16,16 @@ Alongside this work, I study how living systems sense, respond, move, coordinate
 
 One question is whether some functions we associate with cognition are distributed across individuals or groups. I distinguish observable coordination from evidence of a shared mind. Could principles from these systems inspire a future digital cognitive system with capabilities humans lack, or one that exceeds human performance in specific respects? That is a research ambition, not an established result or a claim of overall superiority.
 
+### Consciousness: what remains open
+
+Twentieth-century researchers in the United States and the Soviet Union made important progress in studying how perception, attention, memory, and action work. But explaining these functions does not yet explain why or how subjective experience arises in humans, or how far it extends across other living beings. A living cell can respond and adapt; that alone does not establish that it has subjective experience. The wider question remains open. Modern experiments can compare specific predictions about consciousness without settling its nature, as illustrated by the [Cogitate Consortium’s 2025 study](https://www.nature.com/articles/s41586-025-08888-1).
+
+I am already testing selected cognitive mechanisms that can be studied separately. One goal is to learn whether they help a system build a better understanding of its surroundings. Those experiments test specific functions, not whether the system is conscious.
+
+### Open research and reproducible results
+
+Velantrim is an open research effort. I share work in stages rather than publishing every provisional observation as a result. Before presenting a conclusion, I check it against tests that others can independently rerun. When I publish results, I aim to include the methods, test conditions, and limitations needed to check what the evidence does and does not support.
+
 ## 🌿 Velantrim‑Culture
 
 How can communities keep the context behind their stories, records, and decisions when information is scattered across time? Velantrim‑Culture explores how digital archives, AI, and related tools can help people find original sources, follow changes, and examine possible responses to environmental and social problems. Communities decide what should be preserved and shared.
