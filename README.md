@@ -2,6 +2,14 @@
 
 I’m **Velan**, the independent founder of Velantrim. My open-source research brings together verifiable AI memory, cultural heritage, and the relationship between communities and the places they live.
 
+## 🧠 Research vision: autonomous cognition and digital life
+
+Velantrim‑Culture is one part of a broader inquiry: how do cognitive systems work, and what can we build with the technologies available today to test our understanding?
+
+The long-term question is whether a digital system could sustain its own activity, reason, make decisions, create, and develop motivations of its own without continual human direction. It also asks whether such a system could qualify as a new form of life, and what comparing it with biological life or considering a biological counterpart might teach us. These are open research questions, not claims about what any Velantrim system can do today.
+
+I study cognitive systems and revisit scientific experiments from the nineteenth, twentieth, and twenty-first centuries, drawing on work from Europe, North America, Asia, the former Soviet Union, and contemporary Russia. Historical examples help sharpen the questions we can test in new experiments.
+
 ## 🌿 Velantrim‑Culture
 
 How can communities keep the context behind their stories, records, and decisions when information is scattered across time? Velantrim‑Culture explores how digital archives, AI, and related tools can help people find original sources, follow changes, and examine possible responses to environmental and social problems. Communities decide what should be preserved and shared.
