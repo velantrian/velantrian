@@ -10,6 +10,12 @@ The long-term question is whether a digital system could sustain its own activit
 
 I study cognitive systems and revisit scientific experiments from the nineteenth, twentieth, and twenty-first centuries, drawing on work from Europe, North America, Asia, the former Soviet Union, and contemporary Russia. Historical examples help sharpen the questions we can test in new experiments.
 
+### What can cognition learn from living systems?
+
+Alongside this work, I study how living systems sense, respond, move, coordinate, and adapt. That includes the physiology and movement of plants (including trees), signalling and coordination in bacteria and other microorganisms, and the psychology, cognition, physiology, and motor behaviour of birds, fish, and mammals, including humans.
+
+One question is whether some functions we associate with cognition are distributed across individuals or groups. I distinguish observable coordination from evidence of a shared mind. Could principles from these systems inspire a future digital cognitive system with capabilities humans lack, or one that exceeds human performance in specific respects? That is a research ambition, not an established result or a claim of overall superiority.
+
 ## 🌿 Velantrim‑Culture
 
 How can communities keep the context behind their stories, records, and decisions when information is scattered across time? Velantrim‑Culture explores how digital archives, AI, and related tools can help people find original sources, follow changes, and examine possible responses to environmental and social problems. Communities decide what should be preserved and shared.
