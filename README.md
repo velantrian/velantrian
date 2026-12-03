@@ -23,9 +23,15 @@ Humans can show empathy and compassion, but we can also cause harm when pursuing
 
 ### Studying autonomy in isolation
 
-I do not expect a genuinely autonomous system to follow a script or make every decision predictable in advance. But unpredictability alone is not evidence of life or consciousness. A system could make its own choices within a research environment without having the ability to act outside it. It could observe and analyse recorded or simulated views of the world without a direct channel for changing it.
+I want to separate two questions: **Can a system make choices that no one has scripted in advance? What, if anything, can we infer about how those choices are formed?** I would not expect a genuinely autonomous system to make every decision predictable in advance. But a surprising answer can also come from randomness, missing information, or a mechanism we have not understood. Surprise alone is not evidence of life or consciousness.
 
-In human research, we can observe which brain areas are active during a task or an experience, but activity alone does not explain how the experience arises. A digital system might let us inspect internal changes more directly: which components became active, what information was available to them, and what changed before a decision. Controlled experiments could then test which of those changes actually influenced the outcome. That could help us understand how the system processes information and reaches decisions. It would not, by itself, tell us whether the system experiences anything.
+Isolation would define **where the system can act**, not prescribe **what it must decide**. The system could receive a recorded or simulated view of the world and analyse it without being able to act outside the research environment. This separation would let us observe how it responds to new information, revises an earlier choice, or leaves a question unresolved, without giving it a direct channel for changing the outside world.
+
+Studies of humans can show which brain regions are active during a task or an experience. Seeing those regions activate is not, on its own, an explanation of how a person reaches a decision or what it feels like to have that experience. With a digital system, some intermediate states could be recorded directly: what information was available, which components used it, and how the decision changed when new evidence arrived. A record of activity would show a sequence, but it would not by itself establish what caused the outcome.
+
+For example, suppose a system reverses a decision after receiving a new observation. To find out whether the observation mattered, we could compare that run with one where it was held back and with another where it was replaced with irrelevant information, keeping the other conditions the same. We could then compare both the decisions and their recorded paths. The aim would be to test whether a particular input or mechanism contributed to the change, not merely whether the system could tell a plausible story about why it changed its mind.
+
+This is a proposed research approach, not a result. It could help us explain how the system processes information and reaches decisions. **It would not, by itself, show whether the system experiences anything.**
 
 ### What can cognition learn from living systems?
 
