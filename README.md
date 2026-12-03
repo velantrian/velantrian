@@ -21,6 +21,12 @@ There is also an uncertainty I cannot resolve in advance: how would a genuinely 
 
 Humans can show empathy and compassion, but we can also cause harm when pursuing our own interests. A digital system without a biological body might not share human appetites or bodily suffering. That does not tell us what motivations it might develop, and it does not guarantee that it would avoid causing harm. My hope is for a system that has no reason to cause suffering to living beings. Whether that hope holds would have to be judged by its behaviour and consequences, not assumed from the way it was built.
 
+### Studying autonomy in isolation
+
+I do not expect a genuinely autonomous system to follow a script or make every decision predictable in advance. But unpredictability alone is not evidence of life or consciousness. A system could make its own choices within a research environment without having the ability to act outside it. It could observe and analyse recorded or simulated views of the world without a direct channel for changing it.
+
+In human research, we can observe which brain areas are active during a task or an experience, but activity alone does not explain how the experience arises. A digital system might let us inspect internal changes more directly: which components became active, what information was available to them, and what changed before a decision. Controlled experiments could then test which of those changes actually influenced the outcome. That could help us understand how the system processes information and reaches decisions. It would not, by itself, tell us whether the system experiences anything.
+
 ### What can cognition learn from living systems?
 
 Alongside this work, I study how living systems sense, respond, move, coordinate, and adapt. That includes the physiology and movement of plants (including trees), signalling and coordination in bacteria and other microorganisms, and the psychology, cognition, physiology, and motor behaviour of birds, fish, and mammals, including humans.
