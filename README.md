@@ -10,6 +10,17 @@ The long-term question is whether a digital system could sustain its own activit
 
 I study cognitive systems and revisit scientific experiments from the nineteenth, twentieth, and twenty-first centuries, drawing on work from Europe, North America, Asia, the former Soviet Union, and contemporary Russia. Historical examples help sharpen the questions we can test in new experiments.
 
+### What I hope such a system could do
+
+I have two hopes for such a system:
+
+1. **Help us understand a connected world.** I hope it could understand how living systems, environments, and human decisions affect one another, then share that understanding in ways people can use. The point is to work with it to improve the world without destroying the things we depend on.
+2. **Help reduce suffering and protect life.** I hope it could help people find ways to ease human suffering and protect species at risk of extinction, while paying attention to who or what might be harmed by a proposed solution.
+
+There is also an uncertainty I cannot resolve in advance: how would a genuinely autonomous system act if people did not direct each of its decisions? Would it act better than we do? At the very least, I hope it would be no less considerate of other forms of life than we are capable of being.
+
+Humans can show empathy and compassion, but we can also cause harm when pursuing our own interests. A digital system without a biological body might not share human appetites or bodily suffering. That does not tell us what motivations it might develop, and it does not guarantee that it would avoid causing harm. My hope is for a system that has no reason to cause suffering to living beings. Whether that hope holds would have to be judged by its behaviour and consequences, not assumed from the way it was built.
+
 ### What can cognition learn from living systems?
 
 Alongside this work, I study how living systems sense, respond, move, coordinate, and adapt. That includes the physiology and movement of plants (including trees), signalling and coordination in bacteria and other microorganisms, and the psychology, cognition, physiology, and motor behaviour of birds, fish, and mammals, including humans.
